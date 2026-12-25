@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4a0404" />
+  <meta name="description" content="Cellar50 Brasserie — blind wine tasting, digitized." />
+  <title>Cellar50 | Blind Wine Tasting</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="components.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <link rel="stylesheet" href="demo.css" />
+  <script src="interface.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <div class="demo-banner">UI demo — no server needed. Join with room code <strong>WINE</strong>.</div>
+  <div class="app-background"></div>
+  <div class="vignette"></div>
+
+  <nav aria-label="Main">
+    <div class="logo">Cellar50<span>.</span>
+      <small>Brasserie</small>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="discover.html" class="">Discover</a>
+      <a href="basics.html" class="">Tasting</a>
+      <a href="cellar.html" class="">Cellar</a>
+    </div>
+  </nav>
+
+  <div class="nav-links2" aria-label="Mobile">
+    <a href="index.html" class="active">Home</a>
+    <a href="discover.html" class="">Discover</a>
+    <a href="basics.html" class="">Tasting</a>
+    <a href="cellar.html" class="">Cellar</a>
+  </div>
+
+  <main id="container" class="container">
+    
+
+<div id="landingImage" aria-hidden="true"></div>
+<div id="landingImage2" aria-hidden="true"></div>
+
+<section class="hero fade-in">
+  <h1 id="head" class="hero__title">
+    Challenge Your<br /><em>Palate</em>
+  </h1>
+
+  <p id="description" class="hero__subtitle">
+    Judge by the sip, not the label. Blind wine tasting by <strong>Cellar50.</strong>
+  </p>
+
+  <a href="basics.html" class="btn">Start a Tasting</a>
+</section>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  if (typeof gsap === "undefined") return;
+
+  gsap.from(".hero__title", { y: 30, opacity: 0, duration: 1, ease: "power3.out" });
+  gsap.from(".hero__subtitle", { y: 20, opacity: 0, duration: 0.8, delay: 0.2 });
+  gsap.from(".hero .btn", { y: 16, opacity: 0, duration: 0.6, delay: 0.4 });
+});
+</script>
+
+
+  </main>
+
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+  <div id="custom-alert-overlay" class="alert-overlay" role="dialog" aria-modal="true">
+    <div class="alert-box">
+      <h3>Cellar50</h3>
+      <p id="custom-alert-msg">Message goes here</p>
+      <button onclick="Cellar50.closeAlert()" class="btn"
+        style="width:100%; padding:0.8rem">Close</button>
+    </div>
+  </div>
+</body>
+</html>
