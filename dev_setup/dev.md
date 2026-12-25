@@ -21,6 +21,17 @@ Opens http://127.0.0.1:5000
 
 - Host an event from Tasting, share the code, rate some wines :)
 
+## github pages demo
+
+static ui, no flask needed:
+
+```
+python3 scripts/build_pages.py
+python3 -m http.server 8080 --directory docs
+```
+
+join with room code `WINE`. backend routes stay the same for local full-stack use.
+
 ## env
 
 var: CELLAR50_SECRET, dev fallback, flask session login

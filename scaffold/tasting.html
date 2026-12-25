@@ -272,6 +272,7 @@ function animateBack(prevStep) {
 }
 
 async function submitTasting() {
+  tastingData.wineName = document.getElementById("wineName").value;
   tastingData.scent = document.getElementById("scent").value;
   tastingData.flavour = document.getElementById("flavour").value;
   tastingData.aftertaste = document.getElementById("aftertaste").value;

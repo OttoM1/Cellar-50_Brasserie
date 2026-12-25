@@ -5,7 +5,8 @@
   "scripts": {
     "build:css": "sass styles/main.scss components.css --style=expanded",
     "watch:css": "sass styles/main.scss components.css --watch",
-    "build": "npm run build:css"
+    "build:pages": "python3 scripts/build_pages.py",
+    "build": "npm run build:css && npm run build:pages"
   },
   "devDependencies": {
     "sass": "^1.77.0"

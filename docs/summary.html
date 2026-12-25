@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4a0404" />
+  <meta name="description" content="Cellar50 Brasserie — blind wine tasting, digitized." />
+  <title>Cellar50 | Blind Wine Tasting</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="components.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <link rel="stylesheet" href="demo.css" />
+  <script src="interface.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <div class="demo-banner">UI demo — no server needed. Join with room code <strong>WINE</strong>.</div>
+  <div class="app-background"></div>
+  <div class="vignette"></div>
+
+  <nav aria-label="Main">
+    <div class="logo">Cellar50<span>.</span>
+      <small>Brasserie</small>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="">Home</a>
+      <a href="discover.html" class="">Discover</a>
+      <a href="basics.html" class="active">Tasting</a>
+      <a href="cellar.html" class="">Cellar</a>
+    </div>
+  </nav>
+
+  <div class="nav-links2" aria-label="Mobile">
+    <a href="index.html" class="">Home</a>
+    <a href="discover.html" class="">Discover</a>
+    <a href="basics.html" class="active">Tasting</a>
+    <a href="cellar.html" class="">Cellar</a>
+  </div>
+
+  <main id="container" class="container">
+    
+
+<div class="summary-hero">
+  <h4 class="summary-hero__eyebrow">Event Summary</h4>
+  <h1 class="summary-hero__title">Friday Blind Flight</h1>
+  <p class="summary-hero__host">Hosted by Cellar50</p>
+
+  <div class="room-badge">
+    Room: <strong>WINE</strong>
+    <button onclick="Cellar50.copyText('WINE')" class="btn btn--sm btn--ghost"
+      style="padding:0.3rem 0.8rem">Copy</button>
+  </div>
+</div>
+
+<div class="summary-list">
+  
+  <article class="journal-entry summary-wine">
+    <div class="summary-wine__header">
+      <div>
+        <h3 class="summary-wine__name">Wine 1 · Flight A</h3>
+        <span class="summary-wine__count">Rated by 6 people</span>
+      </div>
+      <div style="text-align:right">
+        <div class="summary-score">86.0<span>%</span></div>
+        <div class="summary-score__label">Avg Score</div>
+      </div>
+    </div>
+
+    <div class="summary-bars">
+      <div class="stat-bar">
+        <div class="stat-bar__header">
+          <span>Acidity</span><strong>7.2</strong>
+        </div>
+        <div class="stat-bar__track">
+          <div class="stat-bar__fill stat-bar__fill--acidity"
+            style="width:72.0%"></div>
+        </div>
+      </div>
+      <div class="stat-bar">
+        <div class="stat-bar__header">
+          <span>Tannin</span><strong>7.8</strong>
+        </div>
+        <div class="stat-bar__track">
+          <div class="stat-bar__fill stat-bar__fill--tannin"
+            style="width:78.0%"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+  
+  <article class="journal-entry summary-wine">
+    <div class="summary-wine__header">
+      <div>
+        <h3 class="summary-wine__name">Wine 2 · Flight A</h3>
+        <span class="summary-wine__count">Rated by 6 people</span>
+      </div>
+      <div style="text-align:right">
+        <div class="summary-score">78.5<span>%</span></div>
+        <div class="summary-score__label">Avg Score</div>
+      </div>
+    </div>
+
+    <div class="summary-bars">
+      <div class="stat-bar">
+        <div class="stat-bar__header">
+          <span>Acidity</span><strong>8.1</strong>
+        </div>
+        <div class="stat-bar__track">
+          <div class="stat-bar__fill stat-bar__fill--acidity"
+            style="width:81.0%"></div>
+        </div>
+      </div>
+      <div class="stat-bar">
+        <div class="stat-bar__header">
+          <span>Tannin</span><strong>2.4</strong>
+        </div>
+        <div class="stat-bar__track">
+          <div class="stat-bar__fill stat-bar__fill--tannin"
+            style="width:24.0%"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+  
+  <article class="journal-entry summary-wine">
+    <div class="summary-wine__header">
+      <div>
+        <h3 class="summary-wine__name">Wine 3 · Flight A</h3>
+        <span class="summary-wine__count">Rated by 5 people</span>
+      </div>
+      <div style="text-align:right">
+        <div class="summary-score">91.0<span>%</span></div>
+        <div class="summary-score__label">Avg Score</div>
+      </div>
+    </div>
+
+    <div class="summary-bars">
+      <div class="stat-bar">
+        <div class="stat-bar__header">
+          <span>Acidity</span><strong>6.8</strong>
+        </div>
+        <div class="stat-bar__track">
+          <div class="stat-bar__fill stat-bar__fill--acidity"
+            style="width:68.0%"></div>
+        </div>
+      </div>
+      <div class="stat-bar">
+        <div class="stat-bar__header">
+          <span>Tannin</span><strong>1.6</strong>
+        </div>
+        <div class="stat-bar__track">
+          <div class="stat-bar__fill stat-bar__fill--tannin"
+            style="width:16.0%"></div>
+        </div>
+      </div>
+    </div>
+  </article>
+  
+
+  <div class="summary-actions">
+    <a href="cellar.html" class="btn btn--ghost">Go to My Cellar</a>
+  </div>
+</div>
+
+
+  </main>
+
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+  <div id="custom-alert-overlay" class="alert-overlay" role="dialog" aria-modal="true">
+    <div class="alert-box">
+      <h3>Cellar50</h3>
+      <p id="custom-alert-msg">Message goes here</p>
+      <button onclick="Cellar50.closeAlert()" class="btn"
+        style="width:100%; padding:0.8rem">Close</button>
+    </div>
+  </div>
+</body>
+</html>

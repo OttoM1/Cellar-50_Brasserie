@@ -1,0 +1,21 @@
+.demo-banner {
+  background: #4a0404;
+  color: #f9f7f2;
+  text-align: center;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  padding: 0.5rem 1rem;
+  position: relative;
+  z-index: 1100;
+}
+
+.demo-banner strong {
+  color: #e8d5a3;
+  font-weight: 600;
+}
+
+.demo-sample-btn {
+  display: block;
+  width: 100%;
+  margin: 0 0 1rem;
+}

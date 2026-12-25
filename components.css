@@ -1,4 +1,4 @@
-﻿@charset "UTF-8";
+@charset "UTF-8";
 :root {
   --cream: #f9f7f2;
   --charcoal: #1a1a1a;
@@ -136,7 +136,6 @@ input, select, button {
   max-width: 1900px;
   margin: 0 auto;
   padding: 2rem;
-  height: 100vh;
   padding-bottom: 6em;
   position: relative;
   z-index: 1;
@@ -647,7 +646,7 @@ select {
 
 .hero {
   text-align: center;
-    margin-top: 28svh;
+  padding-top: 10svh;
 }
 
 .hero__title {
@@ -705,9 +704,6 @@ select {
   .hero__title {
     font-size: 3.8em;
     margin-top: -0.8em;
-  }
-  #landingImage2 {
-    bottom: 10svh !important;
   }
 }
 @media (min-width: 601px) and (max-width: 768px) {
@@ -1149,7 +1145,7 @@ input[type=range]::-webkit-slider-runnable-track {
 .cellarBg {
   position: fixed;
   inset: 0;
-  background: linear-gradient(to bottom, #2a0505 0%, #500303 45%, #730202 70%, #fffde3 100%);
+  background: linear-gradient(to bottom, #2a0505 0%, #4a0404 40%, #1a1a1a 100%);
   z-index: -3;
 }
 

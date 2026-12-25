@@ -60,12 +60,33 @@ Everything else is server-rendered HTML
 
 UX bits: custom alert modal, toast notifs, mobile bottom nav...
 
+## GitHub Pages UI demo
+
+The live Flask app still needs the Python backend. A static UI demo of the same screens is published for GitHub Pages, with mock data so the tasting wizard, discover catalog, cellar, and summary can be clicked through without a server.
+
+```
+python3 scripts/build_pages.py
+python3 -m http.server 8080 --directory docs
+```
+
+Then open http://127.0.0.1:8080
+
+- Host a tasting as usual, or join with room code `WINE`
+- Ratings stay in the browser (`localStorage`)
+- After pushing to `main`, enable **Settings → Pages → GitHub Actions**
+
+The demo build does not replace `backend/server.py` or the local full-stack flow.
+
 ## full repo tree
 
 ```
 Cellar-50_Brasserie/
 ├── backend/
 │   └── server.py
+├── demo/           static mock client for GitHub Pages
+├── docs/           generated Pages output
+├── scripts/
+│   └── build_pages.py
 ├── scaffold/
 ├── static/
 ├── styles/

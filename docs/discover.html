@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#4a0404" />
+  <meta name="description" content="Cellar50 Brasserie — blind wine tasting, digitized." />
+  <title>Cellar50 | Blind Wine Tasting</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="components.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <link rel="stylesheet" href="demo.css" />
+  <script src="interface.js" defer></script>
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <div class="demo-banner">UI demo — no server needed. Join with room code <strong>WINE</strong>.</div>
+  <div class="app-background"></div>
+  <div class="vignette"></div>
+
+  <nav aria-label="Main">
+    <div class="logo">Cellar50<span>.</span>
+      <small>Brasserie</small>
+    </div>
+    <div class="nav-links">
+      <a href="index.html" class="">Home</a>
+      <a href="discover.html" class="active">Discover</a>
+      <a href="basics.html" class="">Tasting</a>
+      <a href="cellar.html" class="">Cellar</a>
+    </div>
+  </nav>
+
+  <div class="nav-links2" aria-label="Mobile">
+    <a href="index.html" class="">Home</a>
+    <a href="discover.html" class="active">Discover</a>
+    <a href="basics.html" class="">Tasting</a>
+    <a href="cellar.html" class="">Cellar</a>
+  </div>
+
+  <main id="container" class="container">
+    
+
+<div class="cellarBg" aria-hidden="true"></div>
+
+<section class="discover">
+  <h2 class="discover-header">The Cellar 50</h2>
+
+  <form class="discover-toolbar" method="get" action="discover.html" id="discoverForm">
+    <input type="hidden" name="type" id="filterType" value="" />
+
+    <input type="search" name="q" class="discover-search"
+      placeholder="Search wines, regions, tags..."
+      value="" aria-label="Search wines" />
+
+    <div class="filter-pills" role="group" aria-label="Filter by type">
+      
+      
+      <button type="button"
+        class="filter-pill active"
+        onclick="setFilter('')">All</button>
+      
+      <button type="button"
+        class="filter-pill "
+        onclick="setFilter('White')">White</button>
+      
+      <button type="button"
+        class="filter-pill "
+        onclick="setFilter('Sparkling')">Sparkling</button>
+      
+      <button type="button"
+        class="filter-pill "
+        onclick="setFilter('Rosé')">Rosé</button>
+      
+      <button type="button"
+        class="filter-pill "
+        onclick="setFilter('Red')">Red</button>
+      
+    </div>
+  </form>
+
+  <p class="discover-count">22 bottles in catalog</p>
+
+  
+  <div class="wine-grid" id="wineGrid">
+    
+    <article class="wine-card" data-type="Red" tabindex="0">
+      <div class="wine-meta">
+        <span>Bordeaux</span><span>2015</span>
+      </div>
+      <h3>Château Margaux</h3>
+      <p>Red</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Oaky</span>
+        
+        <span class="wine-tag">Leather</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Red" tabindex="0">
+      <div class="wine-meta">
+        <span>Margaux, Bordeaux</span><span>2022</span>
+      </div>
+      <h3>Château d&#39;Issan</h3>
+      <p>Red</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Tobacco</span>
+        
+        <span class="wine-tag">Silk</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Red" tabindex="0">
+      <div class="wine-meta">
+        <span>Oakville, Napa Valley</span><span>2021</span>
+      </div>
+      <h3>Harlan Estate</h3>
+      <p>Red</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Blackberry</span>
+        
+        <span class="wine-tag">Earthy</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Red" tabindex="0">
+      <div class="wine-meta">
+        <span>Brunello di Montalcino</span><span>2020</span>
+      </div>
+      <h3>Ciacci Piccolomini d&#39;Aragona</h3>
+      <p>Red</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Licorice</span>
+        
+        <span class="wine-tag">Cocoa</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Red" tabindex="0">
+      <div class="wine-meta">
+        <span>Napa Valley</span><span>2021</span>
+      </div>
+      <h3>Beaulieu Vineyard Georges de Latour</h3>
+      <p>Red</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Dark Fruit</span>
+        
+        <span class="wine-tag">Polished</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Red" tabindex="0">
+      <div class="wine-meta">
+        <span>Margaux, Bordeaux</span><span>2022</span>
+      </div>
+      <h3>Château Giscours</h3>
+      <p>Red</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Graphite</span>
+        
+        <span class="wine-tag">Dark Berries</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="White" tabindex="0">
+      <div class="wine-meta">
+        <span>Marlborough</span><span>2022</span>
+      </div>
+      <h3>Cloudy Bay</h3>
+      <p>White</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Citrus</span>
+        
+        <span class="wine-tag">Grass</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="White" tabindex="0">
+      <div class="wine-meta">
+        <span>Marlborough</span><span>2023</span>
+      </div>
+      <h3>Dog Point</h3>
+      <p>White</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Citrus</span>
+        
+        <span class="wine-tag">Smoke</span>
+        
+        <span class="wine-tag">Melon</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="White" tabindex="0">
+      <div class="wine-meta">
+        <span>Marlborough</span><span>2025</span>
+      </div>
+      <h3>Astrolabe</h3>
+      <p>White</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Lime</span>
+        
+        <span class="wine-tag">Green Pepper</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="White" tabindex="0">
+      <div class="wine-meta">
+        <span>Marlborough</span><span>2025</span>
+      </div>
+      <h3>Clos Henri</h3>
+      <p>White</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Grapefruit</span>
+        
+        <span class="wine-tag">Mineral</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="White" tabindex="0">
+      <div class="wine-meta">
+        <span>Rutherford, Napa</span><span>2022</span>
+      </div>
+      <h3>Simon Family Estate &#39;Golden Ore&#39;</h3>
+      <p>White</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Electric</span>
+        
+        <span class="wine-tag">Vibrant</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="White" tabindex="0">
+      <div class="wine-meta">
+        <span>Traisental, Austria</span><span>2024</span>
+      </div>
+      <h3>Markus Huber Berg EL</h3>
+      <p>White</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Pepper</span>
+        
+        <span class="wine-tag">Lime</span>
+        
+        <span class="wine-tag">Zesty</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Sparkling" tabindex="0">
+      <div class="wine-meta">
+        <span>Champagne, France</span><span>2018</span>
+      </div>
+      <h3>Louis Roederer Brut Nature Rosé</h3>
+      <p>Sparkling</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Dry</span>
+        
+        <span class="wine-tag">Strawberry</span>
+        
+        <span class="wine-tag">Citrus</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Sparkling" tabindex="0">
+      <div class="wine-meta">
+        <span>West Sussex, England</span><span>2016</span>
+      </div>
+      <h3>Nyetimber Blanc de Blancs</h3>
+      <p>Sparkling</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Brioche</span>
+        
+        <span class="wine-tag">Lemon Curd</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Sparkling" tabindex="0">
+      <div class="wine-meta">
+        <span>Champagne, France</span><span>NV</span>
+      </div>
+      <h3>Veuve Monsigny</h3>
+      <p>Sparkling</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Crisp</span>
+        
+        <span class="wine-tag">Apple</span>
+        
+        <span class="wine-tag">Floral</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Sparkling" tabindex="0">
+      <div class="wine-meta">
+        <span>Champagne, France</span><span>2019</span>
+      </div>
+      <h3>Philipponnat Blanc de Noirs</h3>
+      <p>Sparkling</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Black Cherry</span>
+        
+        <span class="wine-tag">Hazelnut</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Sparkling" tabindex="0">
+      <div class="wine-meta">
+        <span>Bouzy, Champagne</span><span>NV</span>
+      </div>
+      <h3>De Margerie Grand Cru Brut</h3>
+      <p>Sparkling</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Red Fruit</span>
+        
+        <span class="wine-tag">Delicate</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Rosé" tabindex="0">
+      <div class="wine-meta">
+        <span>Provence, France</span><span>2024</span>
+      </div>
+      <h3>Château d&#39;Esclans &#39;Rock Angel&#39;</h3>
+      <p>Rosé</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Honey</span>
+        
+        <span class="wine-tag">Almond</span>
+        
+        <span class="wine-tag">Mineral</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Rosé" tabindex="0">
+      <div class="wine-meta">
+        <span>Côtes de Provence, France</span><span>2024</span>
+      </div>
+      <h3>M de Minuty</h3>
+      <p>Rosé</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Peach</span>
+        
+        <span class="wine-tag">Orange</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Rosé" tabindex="0">
+      <div class="wine-meta">
+        <span>Loire Valley, France</span><span>2024</span>
+      </div>
+      <h3>Sancerre &#39;Le Rabault&#39;</h3>
+      <p>Rosé</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Floral</span>
+        
+        <span class="wine-tag">Spicy</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Rosé" tabindex="0">
+      <div class="wine-meta">
+        <span>Mendocino, California</span><span>2024</span>
+      </div>
+      <h3>Saracina Vineyards Rosé</h3>
+      <p>Rosé</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Grapefruit</span>
+        
+        <span class="wine-tag">Intense Saline</span>
+        
+      </div>
+    </article>
+    
+    <article class="wine-card" data-type="Rosé" tabindex="0">
+      <div class="wine-meta">
+        <span>Vipava Valley, Slovenia</span><span>2024</span>
+      </div>
+      <h3>Pikasi Barbera Rosé</h3>
+      <p>Rosé</p>
+      <div style="margin-top:1rem">
+        
+        <span class="wine-tag">Mixed Berries</span>
+        
+        <span class="wine-tag">Juicy</span>
+        
+      </div>
+    </article>
+    
+  </div>
+  
+</section>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const cards = document.querySelectorAll(".wine-card:not(.wine-card2)");
+
+  cards.forEach(el => {
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) { e.target.classList.add("wine-card2"); obs.unobserve(e.target); }
+      });
+    }, { threshold: 0.4 });
+    obs.observe(el);
+  });
+
+  document.querySelectorAll(".wine-card").forEach(card => {
+    card.addEventListener("click", () => {
+      document.querySelectorAll(".wine-card.is-active").forEach(c => c.classList.remove("is-active"));
+      card.classList.add("is-active");
+    });
+  });
+
+  const search = document.querySelector(".discover-search");
+  if (search) {
+    search.addEventListener("input", Cellar50.debounce(() => {
+      document.getElementById("discoverForm").requestSubmit();
+    }, 400));
+  }
+});
+
+function setFilter(type) {
+  document.getElementById("filterType").value = type;
+  document.getElementById("discoverForm").requestSubmit();
+}
+</script>
+
+
+  </main>
+
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+  <div id="custom-alert-overlay" class="alert-overlay" role="dialog" aria-modal="true">
+    <div class="alert-box">
+      <h3>Cellar50</h3>
+      <p id="custom-alert-msg">Message goes here</p>
+      <button onclick="Cellar50.closeAlert()" class="btn"
+        style="width:100%; padding:0.8rem">Close</button>
+    </div>
+  </div>
+</body>
+</html>
