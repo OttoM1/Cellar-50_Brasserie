@@ -138,6 +138,8 @@ input, select, button {
   padding: 2rem;
   padding-bottom: 6em;
   position: relative;
+  height: 90dvh;
+  max-height: 90dvh;
   z-index: 1;
 }
 
@@ -149,9 +151,9 @@ nav {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(255, 253, 246, 0.88);
-  backdrop-filter: blur(18px) saturate(1.2);
-  -webkit-backdrop-filter: blur(18px) saturate(1.2);
+  background: rgba(255, 253, 246, 0.18);
+  backdrop-filter: blur(10px) saturate(1.2);
+  -webkit-backdrop-filter: blur(10px) saturate(1.2);
   border-bottom: 1px solid rgba(74, 4, 4, 0.08);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.9), 0 4px 24px rgba(74, 4, 4, 0.06);
 }
@@ -232,9 +234,9 @@ nav {
     z-index: 1000;
     padding: 0.45rem 0.35rem;
     border-radius: 18px;
-    background: rgba(255, 253, 246, 0.92);
-    backdrop-filter: blur(20px) saturate(1.3);
-    -webkit-backdrop-filter: blur(20px) saturate(1.3);
+    background: rgba(255, 253, 246, 0.3);
+    backdrop-filter: blur(10px) saturate(1.3);
+    -webkit-backdrop-filter: blur(10px) saturate(1.3);
     border: 1px solid rgba(74, 4, 4, 0.1);
     box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(74, 4, 4, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.95);
   }
@@ -250,7 +252,7 @@ nav {
     font-size: 0.6rem;
     text-transform: uppercase;
     letter-spacing: 0.8px;
-    color: rgba(74, 4, 4, 0.45);
+    color: rgba(40, 1, 1, 0.811);
     border-radius: 12px;
     border-bottom: none;
     transition: all 0.25s cubic-bezier(0.25, 1, 0.5, 1);
@@ -448,7 +450,7 @@ select {
   color: #b52f2f !important;
 }
 .wine-card[data-type=Red]::before {
-  background-image: url("/static/red.jpg"), linear-gradient(135deg, #4a0404, #b52f2f);
+  background-image: url("/static/red.jpg");
 }
 
 .wine-card[data-type=White].is-active, .wine-card[data-type=White]:hover {
@@ -459,7 +461,50 @@ select {
   color: #8a8a7a !important;
 }
 .wine-card[data-type=White]::before {
-  background-image: url("/static/white.jpg"), linear-gradient(135deg, #d4cfc0, #8a8a7a);
+  background-image: url("/static/white.jpg");
+  /*,
+    linear-gradient(135deg, #d4cfc0, #8a8a7a)
+    */
+}
+.wine-card[data-type=White]::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4%;
+  height: 100%;
+  content: '';
+  z-index: 2;
+  background: linear-gradient(135deg, #d4cfc0, #8a8a7a);
+}
+.wine-card[data-type=Rosé]::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4%;
+  height: 100%;
+  content: '';
+  z-index: 2;
+  background: linear-gradient(135deg, #ffbfa2, #ff7738);
+}
+.wine-card[data-type=Sparkling]::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4%;
+  height: 100%;
+  content: '';
+  z-index: 2;
+  background: linear-gradient(135deg, #0c3c1f, #65ab7b);
+}
+.wine-card[data-type=Red]::after {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4%;
+  height: 100%;
+  content: '';
+  z-index: 2;
+  background: linear-gradient(135deg, #4a0404, #b52f2f);
 }
 
 .wine-card[data-type=Sparkling].is-active, .wine-card[data-type=Sparkling]:hover {
@@ -473,7 +518,7 @@ select {
   text-shadow: 0 2px 4px white;
 }
 .wine-card[data-type=Sparkling]::before {
-  background-image: url("/static/champagne.jpg"), linear-gradient(135deg, #1a4d2e, #226739);
+  background-image: url("/static/champagne.jpg");
 }
 
 .wine-card[data-type=Rosé].is-active, .wine-card[data-type=Rosé]:hover,
@@ -488,7 +533,7 @@ select {
 }
 .wine-card[data-type=Rosé]::before,
 .wine-card[data-type=Rose]::before {
-  background-image: url("/static/rose.jpg"), linear-gradient(135deg, #ff9a6c, #ff7738);
+  background-image: url("/static/rose.jpg");
 }
 
 .wine-tag {
@@ -646,7 +691,7 @@ select {
 
 .hero {
   text-align: center;
-  padding-top: 10svh;
+  margin-top: 24svh;
 }
 
 .hero__title {
@@ -659,6 +704,13 @@ select {
   font-style: italic;
 }
 
+.btn .home {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
 .hero__subtitle {
   color: #1a1a1a;
   font-size: 1.1rem;
@@ -666,7 +718,8 @@ select {
   max-width: 500px;
   margin-inline: auto;
 }
-.hero__subtitle strong {
+.hero__subtitle strong,
+.hero__subtitle a {
   cursor: pointer;
   text-decoration: underline;
   text-transform: uppercase;
@@ -680,20 +733,20 @@ select {
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
-  filter: saturate(1) contrast(0.6) brightness(1.1);
+  filter: saturate(1) contrast(0.8) brightness(1.1);
   animation: reveal12 2s ease forwards;
   position: absolute;
 }
 
 #landingImage {
-  height: 30%;
+  height: 40%;
   top: 0;
   left: -10%;
   clip-path: polygon(0 0, 100% 0, 10% 100%, 0% 100%);
 }
 
 #landingImage2 {
-  height: 32%;
+  height: 40%;
   bottom: 0;
   right: 0;
   animation-duration: 2.4s;
@@ -701,6 +754,11 @@ select {
 }
 
 @media (max-width: 768px) {
+
+  #landingImage2, #landingImage {
+    height: 31% !important;
+  }
+
   .hero__title {
     font-size: 3.8em;
     margin-top: -0.8em;
@@ -1135,7 +1193,7 @@ input[type=range]::-webkit-slider-runnable-track {
 }
 
 .discover-header {
-  color: white;
+  color: rgb(17, 5, 5);
   font-size: clamp(2rem, 5vw, 2.7rem);
   margin-bottom: 2rem;
   margin-top: 6svh;
@@ -1145,7 +1203,6 @@ input[type=range]::-webkit-slider-runnable-track {
 .cellarBg {
   position: fixed;
   inset: 0;
-  background: linear-gradient(to bottom, #2a0505 0%, #4a0404 40%, #1a1a1a 100%);
   z-index: -3;
 }
 
@@ -1250,7 +1307,7 @@ input[type=range]::-webkit-slider-runnable-track {
 
 .discover-count {
   font-size: 0.75rem;
-  color: rgba(255, 255, 255, 0.55);
+  color: rgba(78, 78, 78, 0.55);
   margin-bottom: 1.25rem;
   text-transform: uppercase;
   letter-spacing: 1.5px;
