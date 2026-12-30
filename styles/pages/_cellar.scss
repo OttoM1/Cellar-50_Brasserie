@@ -1,11 +1,6 @@
 @use "../variables" as *;
 @use "../mixins" as *;
 
-.portfolio-section {
-  margin-top: 12svh;
-  margin-bottom: 4rem;
-}
-
 .scrolling-wrapper {
   display: flex;
   gap: 1.3rem;

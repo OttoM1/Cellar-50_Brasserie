@@ -4,7 +4,7 @@
   display: flex;
   justify-content: center;
   gap: 1rem;
-  margin: 2rem 0 3rem;
+  margin-bottom: 1rem;
 }
 
 .mode-btn {
@@ -38,6 +38,12 @@
   margin: 0 auto;
   box-shadow: 0 17px 32px rgba(0, 0, 0, 0.1);
   min-height: 400px;
+}
+
+@media (max-width: 480px) {
+  .setup-card {
+    padding-inline: 1rem;
+  }
 }
 
 .setup-card__header {

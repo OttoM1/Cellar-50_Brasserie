@@ -3,12 +3,9 @@
 .tasting-interface {
   max-width: 500px;
   margin: 0 auto;
-  min-height: 80vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   position: relative;
-  padding-bottom: 2rem;
 }
 
 .progress-container {

@@ -5,9 +5,10 @@
   overflow-x: hidden;
   max-width: 1900px;
   margin: 0 auto;
-  padding: 2rem;
-  padding-bottom: 6em;
+  padding: 8px;
   position: relative;
+  height: 93dvh;
+  max-height: 93dvh;
   z-index: 1;
 }
 
@@ -163,7 +164,8 @@ nav {
   }
 
   .container {
-    padding-bottom: 6.5rem;
+    /* Keep the last row above the floating navigation. */
+    padding-bottom: calc(4.75rem + 8px);
   }
 }
 

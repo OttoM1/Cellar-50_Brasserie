@@ -135,11 +135,10 @@ input, select, button {
   overflow-x: hidden;
   max-width: 1900px;
   margin: 0 auto;
-  padding: 2rem;
-  padding-bottom: 6em;
+  padding: 8px;
   position: relative;
-  height: 90dvh;
-  max-height: 90dvh;
+  height: 93dvh;
+  max-height: 93dvh;
   z-index: 1;
 }
 
@@ -281,7 +280,8 @@ nav {
     box-shadow: 0 0 8px rgba(74, 4, 4, 0.4);
   }
   .container {
-    padding-bottom: 6.5rem;
+    /* Keep the last row above the floating navigation. */
+    padding-bottom: calc(4.75rem + 8px);
   }
 }
 @media (min-width: 769px) {
@@ -778,7 +778,7 @@ select {
   display: flex;
   justify-content: center;
   gap: 1rem;
-  margin: 2rem 0 3rem;
+  margin-bottom: 1rem;
 }
 
 .mode-btn {
@@ -811,6 +811,12 @@ select {
   margin: 0 auto;
   box-shadow: 0 17px 32px rgba(0, 0, 0, 0.1);
   min-height: 400px;
+}
+
+@media (max-width: 480px) {
+  .setup-card {
+    padding-inline: 1rem;
+  }
 }
 
 .setup-card__header {
@@ -917,12 +923,9 @@ select {
 .tasting-interface {
   max-width: 500px;
   margin: 0 auto;
-  min-height: 80vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   position: relative;
-  padding-bottom: 2rem;
 }
 
 .progress-container {
@@ -1196,7 +1199,6 @@ input[type=range]::-webkit-slider-runnable-track {
   color: rgb(17, 5, 5);
   font-size: clamp(2rem, 5vw, 2.7rem);
   margin-bottom: 2rem;
-  margin-top: 6svh;
   filter: drop-shadow(0 2px 8px rgba(0, 0, 0, 0.35));
 }
 
@@ -1311,11 +1313,6 @@ input[type=range]::-webkit-slider-runnable-track {
   margin-bottom: 1.25rem;
   text-transform: uppercase;
   letter-spacing: 1.5px;
-}
-
-.portfolio-section {
-  margin-top: 12svh;
-  margin-bottom: 4rem;
 }
 
 .scrolling-wrapper {
